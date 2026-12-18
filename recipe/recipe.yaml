@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.0.0"
+  version: "3.0.1"
 
 package:
   name: lume-torch
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/lume-torch/lume_torch-${{ version }}.tar.gz
-  sha256: 276e90b7bd7ff4b7bba1d67a2ad40eebf3015a8dbe1e2683fbcd21745545a676
+  sha256: 7450a014a6fad98bed32c9795d6a52b4b871bc5517d3374dff16b833ef522d97
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
